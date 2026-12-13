@@ -10,7 +10,7 @@ jobs:
       - name: my files
         run: ls
       - name: meri file lao
-        run: actions/checkout@v5
+        uses : actions/checkout@v5
       - name: read my README.md
         run: cat README.md
       
