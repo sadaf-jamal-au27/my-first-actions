@@ -1,1 +1,7 @@
-
+name: My First Robot
+on: push
+jobs:
+  say-hello:
+    runs-on: macos-13
+    steps:
+      - run: echo "Hello! Main robot hun"
