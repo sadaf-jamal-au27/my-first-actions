@@ -11,6 +11,9 @@ jobs:
         run: ls
       - name: meri file lao
         uses : actions/checkout@v5
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
       - name: read my README.md
         run: cat README.md
       
